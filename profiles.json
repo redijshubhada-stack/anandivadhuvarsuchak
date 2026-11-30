@@ -466,5 +466,18 @@
     "height": "5ft 76 inc",
     "birthyear": 1994,
     "education": ""
+  },
+  {
+    "arn": "ARN000037",
+    "id": "ARN000037",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू धनगर ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036081/profiles/ARN000037.jpg",
+    "name": "गणेश राजाराम  सिद",
+    "height": "5 फूट 9 इंच ",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
