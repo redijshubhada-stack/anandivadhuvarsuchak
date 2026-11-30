@@ -765,5 +765,18 @@
     "height": "5.6 ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000060",
+    "id": "ARN000060",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796041581/profiles/ARN000060.jpg",
+    "name": "भिकाजी किसन  पाटील",
+    "height": "5.5ft",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
