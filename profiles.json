@@ -622,5 +622,18 @@
     "height": 5.6,
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000049",
+    "id": "ARN000049",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038106/profiles/ARN000049.jpg",
+    "name": "Bhagtsingh Ramchandra  Powar",
+    "height": 5.7,
+    "birthyear": 1997,
+    "education": ""
   }
 ]
