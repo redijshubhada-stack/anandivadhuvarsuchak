@@ -505,5 +505,18 @@
     "height": "5 फूट 6 इंच",
     "birthyear": 2000,
     "education": ""
+  },
+  {
+    "arn": "ARN000040",
+    "id": "ARN000040",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu sutar",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036785/profiles/ARN000040.jpg",
+    "name": "Rahul Ananda Sutar",
+    "height": "5ft 2inc",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
