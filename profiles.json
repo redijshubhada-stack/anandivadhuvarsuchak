@@ -453,5 +453,18 @@
     "height": "5ft 8inc",
     "birthyear": 1996,
     "education": ""
+  },
+  {
+    "arn": "ARN000036",
+    "id": "ARN000036",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036039/profiles/ARN000036.jpg",
+    "name": "Sagar  Rau Dongale",
+    "height": "5ft 76 inc",
+    "birthyear": 1994,
+    "education": ""
   }
 ]
