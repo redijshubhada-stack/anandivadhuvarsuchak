@@ -700,5 +700,18 @@
     "height": 5.5,
     "birthyear": 1992,
     "education": ""
+  },
+  {
+    "arn": "ARN000055",
+    "id": "ARN000055",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796039033/profiles/ARN000055.jpg",
+    "name": "Sudhant Pandurang  Kadam",
+    "height": 5.3,
+    "birthyear": 1991,
+    "education": ""
   }
 ]
