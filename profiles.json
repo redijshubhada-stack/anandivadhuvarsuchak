@@ -518,5 +518,18 @@
     "height": "5ft 2inc",
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000041",
+    "id": "ARN000041",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu vaishy",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036972/profiles/ARN000041.jpg",
+    "name": "Shashank Dinkar Tayshete",
+    "height": "5ft 4 inc",
+    "birthyear": 1986,
+    "education": ""
   }
 ]
