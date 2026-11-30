@@ -778,5 +778,18 @@
     "height": "5.5ft",
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000061",
+    "id": "ARN000061",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796041801/profiles/ARN000061.jpg",
+    "name": "Pravin  Lahu Manugade",
+    "height": 5.7,
+    "birthyear": 1993,
+    "education": ""
   }
 ]
