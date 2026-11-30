@@ -635,5 +635,18 @@
     "height": 5.7,
     "birthyear": 1997,
     "education": ""
+  },
+  {
+    "arn": "ARN000050",
+    "id": "ARN000050",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू वैश्य वाणी ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038189/profiles/ARN000050.jpg",
+    "name": "प्रशांत नामदेव  धुरे",
+    "height": "5 फुट 2 इंच",
+    "birthyear": 1997,
+    "education": ""
   }
 ]
