@@ -492,5 +492,18 @@
     "height": "5ft 7inc",
     "birthyear": "",
     "education": ""
+  },
+  {
+    "arn": "ARN000039",
+    "id": "ARN000039",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036620/profiles/ARN000039.jpg",
+    "name": "रोहन  नितीन  सुतार",
+    "height": "5 फूट 6 इंच",
+    "birthyear": 2000,
+    "education": ""
   }
 ]
