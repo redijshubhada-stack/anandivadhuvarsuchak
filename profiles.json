@@ -401,5 +401,18 @@
     "height": "5ft 2inc",
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000032",
+    "id": "ARN000032",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796033032/profiles/ARN000032.jpg",
+    "name": "वैभव  विजय बारड",
+    "height": "5 फूट 4 इंच",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
