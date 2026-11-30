@@ -570,5 +570,18 @@
     "height": "5 फूट 6 इंच ",
     "birthyear": 1991,
     "education": ""
+  },
+  {
+    "arn": "ARN000045",
+    "id": "ARN000045",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu vanshyvani",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796037436/profiles/ARN000045.jpg",
+    "name": "Ajit Shekhar Bobhate",
+    "height": "5ft 8inc",
+    "birthyear": 1989,
+    "education": ""
   }
 ]
