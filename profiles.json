@@ -739,5 +739,18 @@
     "height": "5.7ft",
     "birthyear": 1990,
     "education": ""
+  },
+  {
+    "arn": "ARN000058",
+    "id": "ARN000058",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu lohar",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796040666/profiles/ARN000058.jpg",
+    "name": "Ajit Dattatray Lohar",
+    "height": "5.5ft",
+    "birthyear": 2001,
+    "education": ""
   }
 ]
