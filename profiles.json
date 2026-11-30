@@ -362,5 +362,18 @@
     "height": "5ft/10in",
     "birthyear": 1993,
     "education": "B.Farm"
+  },
+  {
+    "arn": "ARN000029",
+    "id": "ARN000029",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "No",
+    "caste": "Hindu maratha",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1793435252/profiles/ARN000029.jpg",
+    "name": "Prafull Balwant Patil",
+    "height": "5ft 6inc",
+    "birthyear": "",
+    "education": "B A ITI"
   }
 ]
