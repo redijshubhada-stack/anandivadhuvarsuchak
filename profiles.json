@@ -713,5 +713,18 @@
     "height": 5.3,
     "birthyear": 1991,
     "education": ""
+  },
+  {
+    "arn": "ARN000056",
+    "id": "ARN000056",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796039363/profiles/ARN000056.jpg",
+    "name": "अनिकेत सर्जेराव  चौगले",
+    "height": "5.9ft",
+    "birthyear": 2000,
+    "education": ""
   }
 ]
