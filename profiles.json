@@ -557,5 +557,18 @@
     "height": "5.5 ft",
     "birthyear": 1999,
     "education": ""
+  },
+  {
+    "arn": "ARN000044",
+    "id": "ARN000044",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796037416/profiles/ARN000044.jpg",
+    "name": "संदीप केरबा  सुतार",
+    "height": "5 फूट 6 इंच ",
+    "birthyear": 1991,
+    "education": ""
   }
 ]
