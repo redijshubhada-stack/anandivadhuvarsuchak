@@ -648,5 +648,18 @@
     "height": "5 फुट 2 इंच",
     "birthyear": 1997,
     "education": ""
+  },
+  {
+    "arn": "ARN000051",
+    "id": "ARN000051",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Sutar",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038274/profiles/ARN000051.jpg",
+    "name": "Omkar Tanaji Sutar",
+    "height": 5.9,
+    "birthyear": 1998,
+    "education": ""
   }
 ]
