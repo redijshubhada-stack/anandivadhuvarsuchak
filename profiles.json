@@ -661,5 +661,18 @@
     "height": 5.9,
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000052",
+    "id": "ARN000052",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu mahar",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038488/profiles/ARN000052.jpg",
+    "name": "Pravin Shripati Kambale",
+    "height": 5.6,
+    "birthyear": 1998,
+    "education": ""
   }
 ]
