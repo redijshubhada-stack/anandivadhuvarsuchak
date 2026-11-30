@@ -674,5 +674,31 @@
     "height": 5.6,
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000053",
+    "id": "ARN000053",
+    "profile": "Groom (वर)",
+    "remarriage": "Yes",
+    "remarriageDetails": "",
+    "caste": "पांचाळ सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038718/profiles/ARN000053.jpg",
+    "name": "प्रज्योत  बबन सुतार",
+    "height": 5.7,
+    "birthyear": 1994,
+    "education": ""
+  },
+  {
+    "arn": "ARN000054",
+    "id": "ARN000054",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu sutar",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796038721/profiles/ARN000054.jpg",
+    "name": "Akash Bhikaji Sutar",
+    "height": 5.5,
+    "birthyear": 1992,
+    "education": ""
   }
 ]
