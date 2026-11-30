@@ -726,5 +726,18 @@
     "height": "5.9ft",
     "birthyear": 2000,
     "education": ""
+  },
+  {
+    "arn": "ARN000057",
+    "id": "ARN000057",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796040551/profiles/ARN000057.jpg",
+    "name": "स्वप्निल  प्रकाश माने",
+    "height": "5.7ft",
+    "birthyear": 1990,
+    "education": ""
   }
 ]
