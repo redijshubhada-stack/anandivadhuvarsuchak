@@ -752,5 +752,18 @@
     "height": "5.5ft",
     "birthyear": 2001,
     "education": ""
+  },
+  {
+    "arn": "ARN000059",
+    "id": "ARN000059",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796040967/profiles/ARN000059.jpg",
+    "name": "पृथ्वीराज  गणपती चव्हाण",
+    "height": "5.6 ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
