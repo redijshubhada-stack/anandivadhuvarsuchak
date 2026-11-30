@@ -388,5 +388,18 @@
     "height": "5ft 6inc",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000031",
+    "id": "ARN000031",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796032405/profiles/ARN000031.jpg",
+    "name": "शुभम  शशिकांत  सुतार",
+    "height": "5ft 2inc",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
