@@ -479,5 +479,18 @@
     "height": "5 फूट 9 इंच ",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000038",
+    "id": "ARN000038",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036321/profiles/ARN000038.jpg",
+    "name": "Kunal Namdev Powar",
+    "height": "5ft 7inc",
+    "birthyear": "",
+    "education": ""
   }
 ]
