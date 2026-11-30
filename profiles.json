@@ -609,5 +609,18 @@
     "height": "5. 7 इंच",
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000048",
+    "id": "ARN000048",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796037879/profiles/ARN000048.jpg",
+    "name": "Sushant Suresh Dhundhare",
+    "height": 5.6,
+    "birthyear": 1995,
+    "education": ""
   }
 ]
