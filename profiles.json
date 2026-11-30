@@ -583,5 +583,18 @@
     "height": "5ft 8inc",
     "birthyear": 1989,
     "education": ""
+  },
+  {
+    "arn": "ARN000046",
+    "id": "ARN000046",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796037648/profiles/ARN000046.jpg",
+    "name": "Vaibhav Hindurao Patil",
+    "height": "5.4 ft",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
