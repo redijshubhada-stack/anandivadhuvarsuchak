@@ -414,5 +414,18 @@
     "height": "5 फूट 4 इंच",
     "birthyear": 1999,
     "education": ""
+  },
+  {
+    "arn": "ARN000033",
+    "id": "ARN000033",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा( 96 कुळी )",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796033907/profiles/ARN000033.jpg",
+    "name": "अनिकेत बाळासाहेब  संकपाळ",
+    "height": "5 फूट 6 इंच ",
+    "birthyear": 1996,
+    "education": ""
   }
 ]
