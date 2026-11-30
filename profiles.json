@@ -427,5 +427,18 @@
     "height": "5 फूट 6 इंच ",
     "birthyear": 1996,
     "education": ""
+  },
+  {
+    "arn": "ARN000034",
+    "id": "ARN000034",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "Hindu Maratha",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796035339/profiles/ARN000034.jpg",
+    "name": "Vaibhav Vijay Barad",
+    "height": "5ft 4inc",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
