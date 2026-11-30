@@ -791,5 +791,18 @@
     "height": 5.7,
     "birthyear": 1993,
     "education": ""
+  },
+  {
+    "arn": "ARN000062",
+    "id": "ARN000062",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू वैश्य वाणी ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796042264/profiles/ARN000062.jpg",
+    "name": "ओंकार  वसंत बिडे",
+    "height": "5.5ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
