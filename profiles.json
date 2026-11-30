@@ -531,5 +531,18 @@
     "height": "5ft 4 inc",
     "birthyear": 1986,
     "education": ""
+  },
+  {
+    "arn": "ARN000042",
+    "id": "ARN000042",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा 96 कुळी ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796036988/profiles/ARN000042.jpg",
+    "name": "रामचंद्र लक्ष्मण  पाटील",
+    "height": "5 फूट ",
+    "birthyear": 1992,
+    "education": ""
   }
 ]
