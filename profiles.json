@@ -817,5 +817,18 @@
     "height": "",
     "birthyear": 1996,
     "education": ""
+  },
+  {
+    "arn": "ARN000064",
+    "id": "ARN000064",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796115427/profiles/ARN000064.jpg",
+    "name": "सागर  आनंदा  साठे- पाटील",
+    "height": "5.2ft",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
