@@ -882,5 +882,18 @@
     "height": "",
     "birthyear": 1997,
     "education": ""
+  },
+  {
+    "arn": "ARN000069",
+    "id": "ARN000069",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू - वैशवाणी",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796118670/profiles/ARN000069.jpg",
+    "name": "अभिषेक  अनिल पानारी",
+    "height": "5.10 Ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
