@@ -999,5 +999,18 @@
     "height": "5.8ft",
     "birthyear": 1997,
     "education": ""
+  },
+  {
+    "arn": "ARN000078",
+    "id": "ARN000078",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796131545/profiles/ARN000078.jpg",
+    "name": "उदय  प्रकाश पाटील",
+    "height": "5.6ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
