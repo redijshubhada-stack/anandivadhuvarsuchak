@@ -973,5 +973,18 @@
     "height": "5.7ft",
     "birthyear": 1999,
     "education": ""
+  },
+  {
+    "arn": "ARN000076",
+    "id": "ARN000076",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796130632/profiles/ARN000076.jpg",
+    "name": "एकनाथ  बाबुराव  आरेकर",
+    "height": "5.7ft",
+    "birthyear": 1994,
+    "education": ""
   }
 ]
