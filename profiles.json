@@ -960,5 +960,18 @@
     "height": "5.2ft",
     "birthyear": 2000,
     "education": ""
+  },
+  {
+    "arn": "ARN000075",
+    "id": "ARN000075",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सोनार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796130101/profiles/ARN000075.jpg",
+    "name": "सिद्धेश  अनिल पोतदार",
+    "height": "5.7ft",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
