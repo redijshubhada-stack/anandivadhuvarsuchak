@@ -869,5 +869,18 @@
     "height": "5.5ft",
     "birthyear": 1992,
     "education": ""
+  },
+  {
+    "arn": "ARN000068",
+    "id": "ARN000068",
+    "profile": "Groom (वर)",
+    "remarriage": "Yes",
+    "remarriageDetails": "",
+    "caste": "हिंदू",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796117877/profiles/ARN000068.jpg",
+    "name": "योगेश   अनिल  परीट",
+    "height": "",
+    "birthyear": 1997,
+    "education": ""
   }
 ]
