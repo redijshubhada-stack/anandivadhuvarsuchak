@@ -986,5 +986,18 @@
     "height": "5.7ft",
     "birthyear": 1994,
     "education": ""
+  },
+  {
+    "arn": "ARN000077",
+    "id": "ARN000077",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू कुंभार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796130973/profiles/ARN000077.jpg",
+    "name": "रोहन  अशोक  कातवरे",
+    "height": "5.8ft",
+    "birthyear": 1997,
+    "education": ""
   }
 ]
