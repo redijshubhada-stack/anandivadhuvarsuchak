@@ -934,5 +934,18 @@
     "height": "5.2ft",
     "birthyear": 1993,
     "education": ""
+  },
+  {
+    "arn": "ARN000073",
+    "id": "ARN000073",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796129390/profiles/ARN000073.jpg",
+    "name": "विनायक  तानाजी पाटील",
+    "height": "5.10ft",
+    "birthyear": 1996,
+    "education": ""
   }
 ]
