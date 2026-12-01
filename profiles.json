@@ -856,5 +856,18 @@
     "height": "5.9ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000067",
+    "id": "ARN000067",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796117326/profiles/ARN000067.jpg",
+    "name": "आशिष  बाजीराव  भाट",
+    "height": "5.5ft",
+    "birthyear": 1992,
+    "education": ""
   }
 ]
