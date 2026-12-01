@@ -895,5 +895,18 @@
     "height": "5.10 Ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000070",
+    "id": "ARN000070",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "जैन",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796128307/profiles/ARN000070.jpg",
+    "name": "पृथ्वीराज आदिनाथ वणकुद्रे",
+    "height": "5.5 ft",
+    "birthyear": 2001,
+    "education": ""
   }
 ]
