@@ -1025,5 +1025,18 @@
     "height": "5.7ft",
     "birthyear": 1997,
     "education": ""
+  },
+  {
+    "arn": "ARN000080",
+    "id": "ARN000080",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796133539/profiles/ARN000080.jpg",
+    "name": "संदीप  श्रीपती पाटील",
+    "height": "5.0 Ft",
+    "birthyear": 1992,
+    "education": ""
   }
 ]
