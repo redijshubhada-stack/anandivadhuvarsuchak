@@ -1012,5 +1012,18 @@
     "height": "5.6ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000079",
+    "id": "ARN000079",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796133146/profiles/ARN000079.jpg",
+    "name": "आशुतोष  धनाजी सुतार",
+    "height": "5.7ft",
+    "birthyear": 1997,
+    "education": ""
   }
 ]
