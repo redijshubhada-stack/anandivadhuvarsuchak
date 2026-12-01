@@ -908,5 +908,18 @@
     "height": "5.5 ft",
     "birthyear": 2001,
     "education": ""
+  },
+  {
+    "arn": "ARN000071",
+    "id": "ARN000071",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू लिंगायत ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796128736/profiles/ARN000071.jpg",
+    "name": "सिद्धार्थ  बाळासाहेब  चव्हाण",
+    "height": "5.4ft",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
