@@ -1168,5 +1168,18 @@
     "height": "5.2ft",
     "birthyear": 1996,
     "education": ""
+  },
+  {
+    "arn": "ARN000091",
+    "id": "ARN000091",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796206065/profiles/ARN000091.jpg",
+    "name": "दिलीप  प्रकाश  पाटील",
+    "height": "5.7ft",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
