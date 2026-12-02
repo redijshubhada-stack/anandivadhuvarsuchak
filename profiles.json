@@ -1077,5 +1077,18 @@
     "height": "5.7ft",
     "birthyear": 1993,
     "education": ""
+  },
+  {
+    "arn": "ARN000084",
+    "id": "ARN000084",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796202245/profiles/ARN000084.jpg",
+    "name": "रणजीत  मधुकर  सुतार",
+    "height": "5.2ft",
+    "birthyear": "",
+    "education": ""
   }
 ]
