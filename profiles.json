@@ -1155,5 +1155,18 @@
     "height": "5.6ft",
     "birthyear": 1996,
     "education": ""
+  },
+  {
+    "arn": "ARN000090",
+    "id": "ARN000090",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796205467/profiles/ARN000090.jpg",
+    "name": "सतिश  राजाराम  मोरे",
+    "height": "5.2ft",
+    "birthyear": 1996,
+    "education": ""
   }
 ]
