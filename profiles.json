@@ -1090,5 +1090,18 @@
     "height": "5.2ft",
     "birthyear": "",
     "education": ""
+  },
+  {
+    "arn": "ARN000085",
+    "id": "ARN000085",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796202765/profiles/ARN000085.jpg",
+    "name": "गजानन  पांडुरंग भांदीगरे",
+    "height": "5.4ft",
+    "birthyear": 1992,
+    "education": ""
   }
 ]
