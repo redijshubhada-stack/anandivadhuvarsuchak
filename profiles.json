@@ -1207,5 +1207,18 @@
     "height": "5.3ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000094",
+    "id": "ARN000094",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू कुंभार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796207041/profiles/ARN000094.jpg",
+    "name": "प्रदीप  पांडुरंग कुंभार",
+    "height": "5.10ft",
+    "birthyear": 1992,
+    "education": ""
   }
 ]
