@@ -1220,5 +1220,18 @@
     "height": "5.10ft",
     "birthyear": 1992,
     "education": ""
+  },
+  {
+    "arn": "ARN000095",
+    "id": "ARN000095",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796207355/profiles/ARN000095.jpg",
+    "name": "वैभव  दिलीप   मांडवकर",
+    "height": "5.10ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
