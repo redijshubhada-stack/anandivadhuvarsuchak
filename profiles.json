@@ -1038,5 +1038,18 @@
     "height": "5.0 Ft",
     "birthyear": 1992,
     "education": ""
+  },
+  {
+    "arn": "ARN000081",
+    "id": "ARN000081",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू कुंभार",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796200967/profiles/ARN000081.jpg",
+    "name": "रोहित  प्रमोद  पुरे कर कुंभार",
+    "height": "5.5ft",
+    "birthyear": 1995,
+    "education": ""
   }
 ]
