@@ -1103,5 +1103,18 @@
     "height": "5.4ft",
     "birthyear": 1992,
     "education": ""
+  },
+  {
+    "arn": "ARN000086",
+    "id": "ARN000086",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796203047/profiles/ARN000086.jpg",
+    "name": "रोहित  बाजीराव कुरणे ( जाधव )",
+    "height": " 5.6ft",
+    "birthyear": 1994,
+    "education": ""
   }
 ]
