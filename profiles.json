@@ -1116,5 +1116,18 @@
     "height": " 5.6ft",
     "birthyear": 1994,
     "education": ""
+  },
+  {
+    "arn": "ARN000087",
+    "id": "ARN000087",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796203432/profiles/ARN000087.jpg",
+    "name": "अमर आनंदराव  चौगले",
+    "height": "5.7ft",
+    "birthyear": 1998,
+    "education": ""
   }
 ]
