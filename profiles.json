@@ -1051,5 +1051,18 @@
     "height": "5.5ft",
     "birthyear": 1995,
     "education": ""
+  },
+  {
+    "arn": "ARN000082",
+    "id": "ARN000082",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796201547/profiles/ARN000082.jpg",
+    "name": "प्रितम  विजय बडी गेरे",
+    "height": "5.4ft",
+    "birthyear": 1999,
+    "education": ""
   }
 ]
