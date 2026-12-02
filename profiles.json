@@ -1129,5 +1129,18 @@
     "height": "5.7ft",
     "birthyear": 1998,
     "education": ""
+  },
+  {
+    "arn": "ARN000088",
+    "id": "ARN000088",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796203743/profiles/ARN000088.jpg",
+    "name": "दिपक  आनंदा सासणे",
+    "height": "",
+    "birthyear": 1993,
+    "education": ""
   }
 ]
