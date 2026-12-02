@@ -1142,5 +1142,18 @@
     "height": "",
     "birthyear": 1993,
     "education": ""
+  },
+  {
+    "arn": "ARN000089",
+    "id": "ARN000089",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू मराठा ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796205055/profiles/ARN000089.jpg",
+    "name": "रुपेश  बाळासाहेब  देसाई",
+    "height": "5.6ft",
+    "birthyear": 1996,
+    "education": ""
   }
 ]
