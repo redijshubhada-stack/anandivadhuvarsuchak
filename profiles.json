@@ -1064,5 +1064,18 @@
     "height": "5.4ft",
     "birthyear": 1999,
     "education": ""
+  },
+  {
+    "arn": "ARN000083",
+    "id": "ARN000083",
+    "profile": "Groom (वर)",
+    "remarriage": "No",
+    "remarriageDetails": "",
+    "caste": "हिंदू सुतार ",
+    "photo": "https://res.cloudinary.com/dfasgr6hd/image/upload/v1796201961/profiles/ARN000083.jpg",
+    "name": "शेखर  आनंदराव  सुतार",
+    "height": "5.7ft",
+    "birthyear": 1993,
+    "education": ""
   }
 ]
